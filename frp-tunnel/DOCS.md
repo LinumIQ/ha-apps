@@ -1,5 +1,12 @@
 # FRP Tunnel - Documentation
 
+> **This add-on has moved.** FRP Tunnel is now **LinumIQ Tunnel**, in the repository
+> `https://github.com/LinumIQ/ha-linumiq-tunnel`. New versions are published there only:
+> this add-on stays at 2.4.3 and gets no more updates. For Home Assistant the new one is
+> a different app, so nothing is updated in place. How to move (unpair here first, then
+> pair the new app; your subdomain stays yours):
+> [Moving from the old repository](https://github.com/LinumIQ/ha-linumiq-tunnel/blob/main/linumiq-tunnel/DOCS.md#moving-from-the-old-repository).
+
 This add-on exposes your local Home Assistant instance to the public
 internet via a persistent reverse tunnel (`frpc`) connected to the
 LinumIQ tunneling service at `linumiq.net`.

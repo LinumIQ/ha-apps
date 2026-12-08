@@ -1,5 +1,13 @@
 # Caddy mTLS Proxy - Documentation
 
+> **This add-on has moved.** Caddy mTLS Proxy is now published from the repository
+> `https://github.com/LinumIQ/ha-caddy-mtls`. New versions are published there only: this
+> add-on stays at 2.3.0 and gets no more updates. For Home Assistant the new one is a
+> different app, so nothing is updated in place, and the new app creates a new certificate
+> authority (every device needs its new client certificate). Read the steps before you
+> start:
+> [Moving from the old repository](https://github.com/LinumIQ/ha-caddy-mtls/blob/main/caddy-mtls/DOCS.md#moving-from-the-old-repository).
+
 This add-on provides a Caddy reverse proxy with mutual TLS (mTLS) authentication for Home Assistant. It automatically obtains SSL certificates from Let's Encrypt and generates client certificates for secure access.
 
 ## Features
